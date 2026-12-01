@@ -75,10 +75,12 @@ contract DeFiLending {
 ```
 # Expected Output:
 Users can deposit ETH and earn interest.
+<img width="1920" height="1200" alt="Screenshot (161)" src="https://github.com/user-attachments/assets/e2d49836-d6d1-40ec-957c-29ed9ae2f8f6" />
 
 
 Users can borrow ETH by providing collateral.
 
+<img width="1920" height="1200" alt="Screenshot (162)" src="https://github.com/user-attachments/assets/126ce9e3-f94a-4297-896a-1ca4be11acbc" />
 
 If collateral < 150% of borrowed amount, liquidators can seize the collateral.
 
@@ -90,8 +92,11 @@ Teaches key DeFi concepts: lending, borrowing, collateral, liquidation.
 
 Introduces risk management: overcollateralization and liquidation.
 
-
 Directly related to DeFi protocols like Aave and Compound.
 
-# RESULT : 
+<img width="1920" height="1200" alt="Screenshot (164)" src="https://github.com/user-attachments/assets/20fc08dc-dd00-4999-8d91-62ba940a951c" />
+<img width="1920" height="1200" alt="Screenshot (163)" src="https://github.com/user-attachments/assets/27103431-88e8-4a79-a4fb-43f36f2e0f6b" />
 
+
+# RESULT : 
+Thus a decentralized lending protocol where users can deposit assets to earn interest and borrow assets by providing collateral. This experiment introduces concepts like overcollateralization, liquidity pools, and interest accrual in DeFi has been done sucessfully
